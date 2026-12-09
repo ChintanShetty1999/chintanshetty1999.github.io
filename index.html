@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chintan Shetty</title>
+<meta name="description" content="Chintan Shetty: computer science master's student at UT San Antonio working in data engineering and machine learning.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;--ink:#1f1f1f;--muted:#6b6b6b;--link:#1772d0;--hover:#f09228;--hl:#ffffd0;--rule:#e6e6e6;
+  --s-frame:#d5dae0;--s-ink:#5f6670;--s-water:#2f5f8f;--s-thin:#a9c1d6;--s-thick:#f3f6f9;
+  --s-hot:#e8590c;--s-warm:#f5a524;--s-mesh:#e6eaee;--s-bad:#c92a2a;--s-mid:#e67700;--s-keep:#2b8a3e;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#141618;--ink:#e6e6e6;--muted:#a3a7ad;--link:#6ea8f7;--hover:#f5a442;--hl:#2a2918;--rule:#2b2f34;
+    --s-frame:#3a4047;--s-ink:#b5bcc5;--s-water:#3f74aa;--s-thin:#6f8ea8;--s-thick:#dde5ec;
+    --s-hot:#ff7a33;--s-warm:#ffc04d;--s-mesh:#242a30;--s-bad:#ff6b6b;--s-mid:#ffa94d;--s-keep:#51cf66;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141618;--ink:#e6e6e6;--muted:#a3a7ad;--link:#6ea8f7;--hover:#f5a442;--hl:#2a2918;--rule:#2b2f34;
+  --s-frame:#3a4047;--s-ink:#b5bcc5;--s-water:#3f74aa;--s-thin:#6f8ea8;--s-thick:#dde5ec;
+  --s-hot:#ff7a33;--s-warm:#ffc04d;--s-mesh:#242a30;--s-bad:#ff6b6b;--s-mid:#ffa94d;--s-keep:#51cf66;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Lato,Verdana,Helvetica,sans-serif;overflow-x:clip}
+a{color:var(--link);text-decoration:none}
+a:hover,a:focus-visible{color:var(--hover)}
+.page{max-width:820px;margin:0 auto;padding:36px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px))}
+.intro{display:grid;grid-template-columns:minmax(0,63fr) minmax(0,37fr);gap:28px;align-items:center;padding:0 12px 8px}
+.name{font-size:32px;font-weight:400;text-align:center;margin:0 0 16px;line-height:1.2}
+.intro p{margin:0 0 12px}
+.links{text-align:center;margin:18px 0 0!important}
+.links a{white-space:nowrap}
+.links .sep{color:var(--muted);margin:0 7px}
+.portrait{display:block;width:100%;max-width:250px;aspect-ratio:1/1;height:auto;border-radius:50%;object-fit:cover;margin:0 auto}
+h2{font-size:22px;font-weight:400;margin:30px 12px 6px}
+.lede{margin:0 12px 10px}
+.row{display:grid;grid-template-columns:160px minmax(0,1fr);gap:22px;align-items:center;padding:16px 12px;border-radius:6px}
+.row.hl{background:var(--hl)}
+.thumb svg{display:block;width:160px;height:120px}
+.thumb text{font:10px Lato,Verdana,sans-serif;fill:var(--s-ink)}
+.ptitle{font-weight:700}
+.by{margin:3px 0 0}
+.venue{font-style:italic}
+.row p,.job p{margin:6px 0 0}
+.job{display:grid;grid-template-columns:160px minmax(0,1fr);gap:22px;padding:10px 12px}
+.when{color:var(--muted);font-size:14px;padding-top:1px}
+.org{font-weight:700}
+.list{list-style:none;margin:0;padding:4px 12px 0}
+.list li{margin:0 0 9px}
+.small{color:var(--muted);font-size:14px}
+.nw{white-space:nowrap}
+footer{margin:40px 12px 0;font-size:13px;color:var(--muted);text-align:right}
+.fr{fill:none;stroke:var(--s-frame)}
+.ln{fill:none;stroke:var(--s-ink);stroke-width:1.5}
+.bad{fill:none;stroke:var(--s-bad);stroke-width:2}
+.mid{fill:none;stroke:var(--s-mid);stroke-width:2}
+.mid-f{fill:var(--s-mid)}
+.keep{fill:none;stroke:var(--s-keep);stroke-width:2}
+.w{fill:var(--s-water)}.t{fill:var(--s-thin)}.k{fill:var(--s-thick);stroke:var(--s-frame);stroke-width:.6}
+.mesh{stroke:var(--s-mesh);stroke-width:1}
+.wall{stroke:var(--s-ink);stroke-width:2}
+.ink-f{fill:var(--s-ink)}
+.jet{fill:url(#jetgrad)}
+.g0{stop-color:var(--s-warm);stop-opacity:.95}.g1{stop-color:var(--s-hot);stop-opacity:.8}.g2{stop-color:var(--s-hot);stop-opacity:.12}
+@media (max-width:640px){
+  .page{padding-top:24px}
+  .intro{grid-template-columns:minmax(0,1fr);gap:14px;padding:0 4px}
+  .intro .photo{order:-1}
+  .portrait{max-width:170px}
+  h2,.lede{margin-left:4px;margin-right:4px}
+  .row,.job{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px 8px}
+  .thumb svg{width:100%;max-width:240px;height:auto}
+  .list{padding:4px 4px 0}
+  footer{text-align:left;margin-left:4px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="intro">
+    <div>
+      <h1 class="name">Chintan Shetty</h1>
+      <p>I'm a master's student in computer science at <a href="https://www.utsa.edu/">UT San Antonio</a>, finishing in December 2026. I also work part time at the <a href="https://www.utsystem.edu/">University of Texas System</a>, building features for the web applications UT institutions run on. That work is mostly C#/.NET, SQL Server and <span class="nw">T-SQL</span>, reviewed and shipped through Azure DevOps.</p>
+      <p>Before grad school I spent more than three years in industry in Bangalore. At Mu Sigma I led a <span class="nw">10-member</span> analytics team for Flybuys, Australia's largest loyalty program, where our customer segmentation raised retention 8% and our A/B tests lifted conversion 15%. Before that I was at Tata Consultancy Services, keeping SAP BusinessObjects and OBIEE reporting running for a UK national pension scheme with more than 1,000 users.</p>
+      <p>At UTSA I'm a graduate research assistant. My thesis is about what large language models lose when they're made to forget something. I've also worked on mapping Antarctic sea ice from satellite images and on simulation data for a hydrogen combustion surrogate model.</p>
+      <p>I'm looking for full-time roles in data engineering, analytics, software or machine learning, starting February 2027.</p>
+      <p class="links"><a href="mailto:chintanshett@gmail.com">Email</a><span class="sep">/</span><a href="Chintan_Shetty_Resume.pdf">Resume</a><span class="sep">/</span><a href="https://www.linkedin.com/in/chintan-shetty">LinkedIn</a><span class="sep">/</span><a href="https://github.com/ChintanShetty1999">GitHub</a></p>
+    </div>
+    <div class="photo"><img class="portrait" src="photo.jpg" width="400" height="400" alt="Chintan Shetty"></div>
+  </header>
+
+  <main>
+    <h2>Research</h2>
+    <p class="lede">I like problems where the hard part is knowing whether the result is right. Most of my research time goes into the evaluation side: benchmarks that catch what the standard metrics miss, and checks that a faster training setup didn't change the answer.</p>
+
+    <div class="row hl">
+      <div class="thumb">
+        <svg viewBox="0 0 160 120" role="img" aria-label="Diagram: unlearning removes one fact; the open question is whether a linked fact the model should keep gets damaged too">
+          <rect class="fr" x=".5" y=".5" width="159" height="119" rx="5"/>
+          <path class="ln" d="M48 64H66M94 64H112"/>
+          <circle class="bad" cx="34" cy="64" r="14"/>
+          <path class="bad" d="M27 57L41 71M41 57L27 71"/>
+          <circle class="mid" cx="80" cy="64" r="14" stroke-dasharray="4 3"/>
+          <circle class="keep" cx="126" cy="64" r="14"/>
+          <path class="mid" stroke-width="1.5" d="M40 46Q57 28 74 46"/>
+          <path class="mid-f" d="M74 46L67.7 43.7L72.1 39.6Z"/>
+          <text x="57" y="26" text-anchor="middle">leak?</text>
+          <text x="34" y="96" text-anchor="middle">forget</text>
+          <text x="80" y="96" text-anchor="middle">linked</text>
+          <text x="126" y="96" text-anchor="middle">keep</text>
+        </svg>
+      </div>
+      <div>
+        <span class="ptitle">Measuring collateral damage in LLM unlearning</span>
+        <div class="by"><b>Chintan Shetty</b></div>
+        <div class="venue">M.S. thesis, UT San Antonio, in progress. Federally funded.</div>
+        <p>Unlearning methods are usually scored on two things: did the model forget the target, and did it keep everything else. Neither score catches damage to knowledge that is linked to what was removed. I built MedUnlearn-Bench and CodeUnlearn-Bench, 231 cross-dependency triplets each, and a Cross-Leakage Score (CLS) that measures that damage. So far I've evaluated 10+ models with PyTorch and Hugging Face and run a transfer study of the RMU method.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="thumb">
+        <svg viewBox="0 0 160 120" role="img" aria-label="Diagram: a segmentation grid with thick ice on the left, thin ice in the middle and open water on the right">
+          <rect class="fr" x=".5" y=".5" width="159" height="119" rx="5"/>
+          <g>
+            <rect class="k" x="8" y="6" width="17" height="17"/><rect class="k" x="26" y="6" width="17" height="17"/><rect class="k" x="44" y="6" width="17" height="17"/><rect class="k" x="62" y="6" width="17" height="17"/><rect class="t" x="80" y="6" width="17" height="17"/><rect class="t" x="98" y="6" width="17" height="17"/><rect class="w" x="116" y="6" width="17" height="17"/><rect class="w" x="134" y="6" width="17" height="17"/>
+            <rect class="k" x="8" y="24" width="17" height="17"/><rect class="k" x="26" y="24" width="17" height="17"/><rect class="k" x="44" y="24" width="17" height="17"/><rect class="t" x="62" y="24" width="17" height="17"/><rect class="t" x="80" y="24" width="17" height="17"/><rect class="w" x="98" y="24" width="17" height="17"/><rect class="w" x="116" y="24" width="17" height="17"/><rect class="w" x="134" y="24" width="17" height="17"/>
+            <rect class="k" x="8" y="42" width="17" height="17"/><rect class="k" x="26" y="42" width="17" height="17"/><rect class="k" x="44" y="42" width="17" height="17"/><rect class="k" x="62" y="42" width="17" height="17"/><rect class="t" x="80" y="42" width="17" height="17"/><rect class="t" x="98" y="42" width="17" height="17"/><rect class="w" x="116" y="42" width="17" height="17"/><rect class="w" x="134" y="42" width="17" height="17"/>
+            <rect class="k" x="8" y="60" width="17" height="17"/><rect class="k" x="26" y="60" width="17" height="17"/><rect class="t" x="44" y="60" width="17" height="17"/><rect class="t" x="62" y="60" width="17" height="17"/><rect class="t" x="80" y="60" width="17" height="17"/><rect class="w" x="98" y="60" width="17" height="17"/><rect class="w" x="116" y="60" width="17" height="17"/><rect class="w" x="134" y="60" width="17" height="17"/>
+            <rect class="k" x="8" y="78" width="17" height="17"/><rect class="k" x="26" y="78" width="17" height="17"/><rect class="k" x="44" y="78" width="17" height="17"/><rect class="t" x="62" y="78" width="17" height="17"/><rect class="w" x="80" y="78" width="17" height="17"/><rect class="w" x="98" y="78" width="17" height="17"/><rect class="w" x="116" y="78" width="17" height="17"/><rect class="w" x="134" y="78" width="17" height="17"/>
+            <rect class="k" x="8" y="96" width="17" height="17"/><rect class="k" x="26" y="96" width="17" height="17"/><rect class="t" x="44" y="96" width="17" height="17"/><rect class="t" x="62" y="96" width="17" height="17"/><rect class="t" x="80" y="96" width="17" height="17"/><rect class="w" x="98" y="96" width="17" height="17"/><rect class="w" x="116" y="96" width="17" height="17"/><rect class="w" x="134" y="96" width="17" height="17"/>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <span class="ptitle">Antarctic sea ice classification from Sentinel-2 imagery</span>
+        <div class="venue">Paper in preparation, UT San Antonio</div>
+        <p>A U-Net segmentation model that separates open water, thin ice and thick ice in Sentinel-2 images. The labels come from physics-informed rules on HSV brightness and albedo, so the 11,000+ training patches needed no hand annotation. Draft results on about 1,800 held-out patches are 84% accuracy and 0.80 macro-F1. With Horovod on 8 NVIDIA A100 GPUs, training ran 7.21× faster (about 90% parallel efficiency), and TOST equivalence tests with bootstrap intervals showed it matched single-GPU training.</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="thumb">
+        <svg viewBox="0 0 160 120" role="img" aria-label="Diagram: a fuel jet rising from a wall and bending downstream in a crossflow, drawn over a simulation mesh">
+          <defs><linearGradient id="jetgrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" class="g0"/><stop offset=".45" class="g1"/><stop offset="1" class="g2"/></linearGradient></defs>
+          <rect class="fr" x=".5" y=".5" width="159" height="119" rx="5"/>
+          <path class="mesh" d="M20 6V100M40 6V100M60 6V100M80 6V100M100 6V100M120 6V100M140 6V100M6 20H154M6 40H154M6 60H154M6 80H154"/>
+          <path class="jet" d="M34 100C34 70 52 46 152 38L152 60C76 62 52 78 46 100Z"/>
+          <path class="wall" d="M6 100H154"/>
+          <rect class="ink-f" x="34" y="100" width="12" height="12"/>
+          <path class="ln" d="M8 26H22M8 46H22M8 66H22"/>
+          <path class="ink-f" d="M24 26l-5-3v6zM24 46l-5-3v6zM24 66l-5-3v6z"/>
+        </svg>
+      </div>
+      <div>
+        <span class="ptitle">Numerical Assessment of Turbulence-Chemistry Interactions in Hydrogen Jets in Supersonic Crossflow</span>
+        <div class="by">Co-authored with S. Roy and G. Araya</div>
+        <div class="venue">Submitted to Next Chemical Engineering (Elsevier), 2026</div>
+        <p>Part of a federally funded hydrogen combustion project at UTSA. I ran OpenFOAM URANS simulations of reacting hydrogen jets on HPC clusters and processed the 3D velocity, temperature, pressure and species fields into a training database for a neural operator surrogate model.</p>
+      </div>
+    </div>
+
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="when">Aug 2026 – present</div>
+      <div><span class="org">University of Texas System</span>, Austin
+        <p>Part time, placed through UTSA's Bold Careers program. Nearly 100 feature changes across about 30 web applications and 40+ <span class="nw">T-SQL</span> stored procedures, each through pull request review and a CI build in Azure DevOps.</p></div>
+    </div>
+    <div class="job">
+      <div class="when">Jan 2025 – present</div>
+      <div><span class="org">UT San Antonio</span>, San Antonio
+        <p>Graduate research assistant on two federally funded projects, described above.</p></div>
+    </div>
+    <div class="job">
+      <div class="when">Jan 2023 – Jan 2025</div>
+      <div><span class="org">Mu Sigma</span>, Bangalore
+        <p>Analytics for Flybuys (Coles Group and Wesfarmers) and McCain. I led a <span class="nw">10-member</span> team, built Python and SQL workflows over 10M+ records with automated validation (30% more efficient), cut SQL report run time 40% and built 12 executive Power BI dashboards. Spot Award, December 2024.</p></div>
+    </div>
+    <div class="job">
+      <div class="when">Aug 2021 – Jan 2023</div>
+      <div><span class="org">Tata Consultancy Services</span>, Bangalore
+        <p>SAP BusinessObjects and OBIEE reporting for NEST, a UK national pension scheme with 1,000+ users: 12% better reporting performance, 16% better data accuracy, and 50+ production incidents resolved within SLA through root cause analysis.</p></div>
+    </div>
+
+    <h2>Projects</h2>
+    <ul class="list">
+      <li><b>SmartTask AI</b>, a task manager on a serverless back end (JavaScript, TypeScript, Cloudflare Workers).</li>
+      <li><b>Kanban Board</b>, built from reusable React components in TypeScript and deployed on Vercel.</li>
+      <li><b>Job Recommender</b>, collaborative filtering in Python and scikit-learn, 90%+ accuracy on test data.</li>
+      <li><b>Data Pipeline and A/B Testing</b>, Python and SQL that take an experiment from data validation through statistical tests to a report.</li>
+      <li><b>Distributed Matrix Multiplication</b> in C with MPI, benchmarked as processes are added.</li>
+      <li><b>Drought Prediction</b>, machine learning models trained on large environmental datasets.</li>
+      <li class="small">Code is on <a href="https://github.com/ChintanShetty1999">GitHub</a>.</li>
+    </ul>
+
+    <h2>Education</h2>
+    <ul class="list">
+      <li><b>M.S., Computer Science</b>, UT San Antonio, 2025 – December 2026 (expected). GPA 3.7.</li>
+      <li><b>B.E., Computer Science</b>, Shri Madhwa Vadiraja Institute of Technology, India, 2017 – 2021.</li>
+      <li>Computer Science Graduate Competitive Scholarship (2025, 2026), CAICC Competitive Scholarship (2026), Spot Award at Mu Sigma (2024).</li>
+    </ul>
+  </main>
+
+  <footer>Layout inspired by <a href="https://jonbarron.info/">Jon Barron's website</a>.</footer>
+</div>
+</body>
+</html>
